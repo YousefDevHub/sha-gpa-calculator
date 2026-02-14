@@ -1,0 +1,36 @@
+/* Layout - Container, grid, structure */
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 1100px;
+    margin: auto;
+    padding: 24px;
+}
+
+h1 {
+    margin-bottom: 24px;
+    font-weight: 700;
+    font-size: 1.75rem;
+    color: var(--text);
+}
+
+.title-s { color: var(--title-s); }
+.title-h { color: var(--title-h); }
+.title-a { color: var(--title-a); }
+
+.top-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.top-row .card {
+    margin: 0;
+}
+
+.subjects {
+    margin-top: 24px;
+}

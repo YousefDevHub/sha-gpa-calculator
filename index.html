@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHA GPA Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1><span class="title-s">S</span><span class="title-h">H</span><span class="title-a">A</span> GPA Calculator</h1>
+
+<div class="top-row">
+<div class="card">
+    <label>Previous GPA</label>
+    <input type="number" step="0.01" id="prevGpa" value="0">
+
+    <label>Previous Hours</label>
+    <input type="number" id="prevHours" value="0">
+</div>
+
+<div class="result card-sized">
+    <div id="termGpa">Current Term GPA: 0.00</div>
+    <div id="cumGpa">Cumulative GPA: 0.00</div>
+    <div id="totalHours">Total Hours: 0</div>
+</div>
+</div>
+
+<div class="subjects" id="subjects"></div>
+
+<br>
+<button class="add-btn" onclick="addSubject()" title="Add Subject">➕</button>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/calculator.js"></script>
+<script src="js/subjects.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
